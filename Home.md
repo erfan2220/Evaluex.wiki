@@ -30,7 +30,8 @@ Here are some visuals to demonstrate the functionality and design of the project
 
  Interface for attaching files and adding comments.
 
-![Uploading 5.png…]()
+![5](https://github.com/user-attachments/assets/d1838613-198b-4733-a6f1-7bd40dc5cecc)
+
 
 ## Open Source Contribution
 EvalueX is an open-source project designed to improve productivity and KPI tracking. It serves as a template for implementing notification systems, user dashboards, and collaborative tools.
