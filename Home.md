@@ -14,8 +14,8 @@ Three Types of Comments: The system supports three distinct comment types for ef
 General comments
 System-generated comments
 Administrative notes
-Screenshots
-Here are some visuals to demonstrate the functionality and design of the project:
+## Screenshots
+## Here are some visuals to demonstrate the functionality and design of the project:
 
 
  ## Example of notifications for KPI deadlines.
@@ -24,11 +24,11 @@ Here are some visuals to demonstrate the functionality and design of the project
 
 ![10](https://github.com/user-attachments/assets/3916777c-50f8-4b71-b40e-871d4e205d01)
 
- Administrative dashboard for managing users and KPIs.
+##  Administrative dashboard for managing users and KPIs.
 
 ![8](https://github.com/user-attachments/assets/acfd3e2c-7b44-4bd7-a434-7d459ca3613b)
 
- Interface for attaching files and adding comments.
+##  Interface for attaching files and adding comments.
 
 ![5](https://github.com/user-attachments/assets/d1838613-198b-4733-a6f1-7bd40dc5cecc)
 
